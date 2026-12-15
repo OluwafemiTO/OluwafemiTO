@@ -6,7 +6,7 @@
 
 </div>
 
-🎓 BSc. Computer Science Graduate from Babcock University
+🎓 BSc. Computer Science Graduate from Babcock University<br>
 📍 Based in Nigeria   
 
 
