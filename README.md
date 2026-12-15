@@ -6,9 +6,8 @@
 
 </div>
 
-🎓 BSc. Computer Science Student at Babcock University
+🎓 BSc. Computer Science Graduate from Babcock University
 📍 Based in Nigeria   
-🧑‍🏫 Passionate about teaching others Java, C, and backend development  
 
 
 ### 🚀 Tech Stack
