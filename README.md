@@ -21,10 +21,8 @@
 
 ### 🤓 Fun fact: ...
 
-- 🧠 I treat bugs like side quests — annoying, but I always come out stronger.
-- 🧑‍🏫 I mentor devs because teaching is the best way to learn... and because I’m lowkey good at it.
-- 🌍 I still think semicolons should come with a warning label.
 - 📚 Studied CS at Babcock... but learned *everything else* from the school of YouTube + Docs.
+- 🌍 I still think semicolons should come with a warning label.
 - 📱 Flutter and I are in a love-hate relationship — but we’re working it out.
 
 
@@ -44,11 +42,6 @@
 [![trophy](https://github-profile-trophy.vercel.app/?username=OluwafemiTO&theme=onestar&no-frame=false&no-bg=false&margin-w=4&exclude=Star,Review,Issue,Stars,Reviews,Issues)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
-
-## 📉 My GitHub Contribution Graph<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="10px"/>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OluwafemiTO&theme=tokyo-night&bg_color=0f0f0f&color=00ff99&line=ff4d6d&point=ffffff&area=true&hide_border=true" alt="codedbyfemi's Colorful Contribution Graph" />
-</p>
 
 ## 📊 GitHub Statistics
 
